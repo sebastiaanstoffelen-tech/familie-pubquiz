@@ -131,3 +131,15 @@ small,.kop{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacin
 .feest{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .feest i{position:absolute;top:-20px;width:8px;height:15px;background:var(--kleur);animation:val 3.2s ease-in both}
 @keyframes val{to{transform:translate(24px,110vh) rotate(760deg)}}
+.d8{background:#ffcf77}.d9{background:#a4e7ec}.d10{background:#ffb5c5}.d11{background:#e5ccac}
+.overzicht{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;margin-top:16px}
+.overzicht .speler{gap:7px;font-size:14px;border-bottom:1px solid #ffffff16}
+.overzicht .dier{width:30px;height:30px;font-size:19px}
+.uitleg{margin:0 auto 10px;line-height:1.55;text-wrap:pretty}
+@media(max-width:560px){
+ .overzicht{grid-template-columns:1fr}
+ .overzicht .speler{padding:5px 0}
+ .rang .speler{gap:7px;font-size:14px}
+ .rang{gap:4px}
+ .meta{gap:7px}
+}
